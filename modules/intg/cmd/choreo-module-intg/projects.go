@@ -125,7 +125,6 @@ func projectReport(p project, next string) result.Result {
 //
 // The API pages the organization's projects, so every page is read and the
 // count is of all of them (#347).
-// to read.
 func projectList(command *cobra.Command) module.Handler {
 	return func(ctx context.Context, request module.Request) (result.Result, error) {
 		if err := noArguments(command.Flags().Args(), "Run choreo intg project list."); err != nil {
